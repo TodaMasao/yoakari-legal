@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>よあかり / Yoakari — よあかり / Yoakari</title>
+<meta name="description" content="Yoakari — a night town that lights up when you decide not to open an app.">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#ffffff; --fg:#1a1a1a; --link:#0a5aa8; --muted:#5a5f66; --rule:#767676; --card:#f4f6f8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#121212; --fg:#e8e8e8; --link:#7fc4ff; --muted:#a9b0b8; --rule:#767676; --card:#1c1f22; }
+  }
+  body{ background:var(--bg); color:var(--fg);
+        font-family:-apple-system,"Hiragino Sans",system-ui,sans-serif; line-height:1.8;
+        max-width:720px; margin:0 auto; padding:24px; }
+  h1{ font-size:1.5rem; line-height:1.45; }
+  h2{ font-size:1.2rem; margin-top:2.2em; border-bottom:1px solid var(--rule); padding-bottom:.2em; }
+  h3{ font-size:1.05rem; margin-top:1.7em; }
+  h4{ font-size:1rem; margin-top:1.4em; }
+  a{ color:var(--link); }
+  /* opacity は使わない: 祖先の opacity は子孫リンクの実効コントラストまで下げるため（色で表現する） */
+  .muted{ color:var(--muted); }
+  hr{ border:none; border-top:1px solid var(--rule); margin:2.5em 0; }
+  nav{ font-size:.95rem; }
+  nav.site{ margin-bottom:.3em; }
+  nav.lang{ margin-bottom:2em; }
+  .cta{ display:inline-block; padding:.6em 1.2em; border:1px solid var(--rule); border-radius:10px;
+        text-decoration:none; font-weight:600; margin:.4em 0; }
+  .notice{ background:var(--card); border-left:4px solid var(--rule); border-radius:8px;
+           padding:.4em 1em; margin:2.5em 0; }
+  ul{ padding-left:1.2em; }
+</style>
+</head>
+<body>
+<h1>よあかり / Yoakari — よあかり / Yoakari</h1>
+<nav class="site"><a href="./index.html">Home / トップ</a> ・ <a href="./privacy.html">Privacy / プライバシー</a> ・ <a href="./terms.html">Terms / 利用規約</a> ・ <a href="./support.html">Support / サポート</a></nav>
+
+<p>よあかりは、つい開いてしまうアプリを開こうとしたときに、夜の街の画面をはさむアプリです。
+「開くのをやめる」を選ぶと、街の窓に灯がひとつともります。</p>
+<p>Yoakari puts a quiet night town between you and the app you keep opening.
+When you choose to stop, one more window lights up.</p>
+<ul>
+  <li><a href="./privacy.html">プライバシーポリシー / Privacy Policy</a></li>
+  <li><a href="./terms.html">利用規約 / Terms of Use</a></li>
+  <li><a href="./support.html">サポート / Support</a></li>
+</ul>
+
+<hr>
+<p class="muted">© 2026 Yoakari</p>
+</body>
+</html>
